@@ -2,6 +2,7 @@
   <img src="assets/banner.svg" alt="Maria Kirichek · enjoing Data Science, ML (classic and NLP) · SPbPU" width="100%" />
 </p>
 
+
 <p align="center">
   <a href="https://t.me/kirimusha"><img src="https://img.shields.io/badge/Telegram-@kirimusha-E87824?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram: @kirimusha" /></a>
   <a href="https://t.me/kirimushroom"><img src="https://img.shields.io/badge/Telegram-@kirimushroom-B95018?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram: @kirimushroom" /></a>
